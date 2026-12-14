@@ -31,5 +31,5 @@ Looking for an entry-level Software Developer opportunity where I can apply my t
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/kj158381
-- LinkedIn: linkedin.com/in/jagan-m-63893a3b0/
+- LinkedIn: https://linkedin.com/in/jagan-m-63893a3b0/
 - Portfolio: https://jaganm.netlify.app/
